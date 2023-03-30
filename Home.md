@@ -1,1 +1,1 @@
-Welcome to the WorkshopOnSoftwareEngineeringProject wiki!
+Welcome to the Workshop on Software Engineering Project wiki!
